@@ -99,6 +99,17 @@ a{color:inherit}
 .store-mark svg{width:52px;height:52px}
 .desc{margin:6px 0 0;font-size:12px;color:#6f6150;line-height:1.55}
 
+/* 쿠팡 로켓 가성비 뷰티 */
+.coupang-sec{margin-top:16px;padding:16px 13px 4px;border-radius:20px;background:linear-gradient(160deg,#fff7ee 0%,#fffdf9 60%,#fdf3e4 100%);border:1px solid #f0dcc4;box-shadow:0 4px 16px rgba(140,100,40,.08)}
+.coupang-sec .sec-head h2{font-size:17.5px;line-height:1.3}
+.coupang-sec .sec-sub{margin:5px 0 10px}
+.coupang-disc{margin:0 0 12px;padding:9px 11px;border-radius:11px;background:#fff1e4;border:1px solid #f0ccb0;font-size:11px;line-height:1.55;color:#8a4524;word-break:keep-all}
+.card-coupang{background:#fffdf8;border-color:#f1dfc9}
+.card-coupang .body{padding:13px 14px 12px}
+.card-coupang .body h3{margin-bottom:6px}
+.chip.rocket{background:#fdece3;color:#a8421f}
+.card-coupang .meta{margin-top:8px}
+
 /* 최상단 스마트스토어 강조 배너 */
 .top-store{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:10px 12px;margin:2px 0 16px;padding:16px 16px 14px;border-radius:20px;background:linear-gradient(135deg,#7a5a22 0%,#a9772f 52%,#c9a055 100%);color:#fff8ea;text-decoration:none;box-shadow:0 8px 22px rgba(122,90,34,.28);overflow:hidden;transition:transform .15s,box-shadow .15s}
 .top-store::after{content:"";position:absolute;inset:0;background:radial-gradient(220px 130px at 100% 0%,rgba(255,248,234,.30),rgba(255,248,234,0) 70%);pointer-events:none}
@@ -151,10 +162,61 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     <span class="top-store-body">
       <span class="top-store-kicker">NAVER SMARTSTORE</span>
       <span class="top-store-title">오늘의 생활 마켓</span>
-      <span class="top-store-desc">네이버 스마트스토어 · 무료배송 생활꿀템 30종</span>
+      <span class="top-store-desc">네이버 스마트스토어 · 무료배송 생활꿀템 35종</span>
     </span>
     <span class="top-store-cta">스마트스토어 바로가기 →</span>
   </a>
+
+  <section class="section coupang-sec" data-section="coupang" aria-labelledby="h-coupang">
+    <div class="sec-head"><h2 id="h-coupang">🔥 쿠팡 로켓 가성비 뷰티 4종 (12/26 기준)</h2></div>
+    <p class="sec-sub">로켓배송으로 빠르게 받는 가성비 뷰티 4종</p>
+    <p class="coupang-disc">이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (가격·할인율은 2026-12-26 기준, 결제 전 실시간 가격 확인)</p>
+
+    <article class="card card-coupang" data-cat="coupang">
+      <a class="card-link" href="https://link.coupang.com/a/jNfw4AFT4u" target="_blank" rel="noopener nofollow sponsored" aria-label="일리윤 히알루론 모이스춰 수분크림 100ml — 쿠팡에서 보기">
+        <div class="body">
+          <p class="brand">일리윤</p>
+          <h3>히알루론 모이스춰 수분크림 100ml</h3>
+          <div class="chips"><span class="chip rocket">🚀 로켓배송</span></div>
+          <p class="price-row"><span class="pct">46%</span><span class="now">8,010원</span></p>
+          <p class="meta"><span>가격·할인율 12/26 기준</span><span class="go">쿠팡에서 보기 →</span></p>
+        </div>
+      </a>
+    </article>
+    <article class="card card-coupang" data-cat="coupang">
+      <a class="card-link" href="https://link.coupang.com/a/jNfyJ8v4uq" target="_blank" rel="noopener nofollow sponsored" aria-label="닥터지 블랙 스네일크림 50ml — 쿠팡에서 보기">
+        <div class="body">
+          <p class="brand">닥터지</p>
+          <h3>블랙 스네일크림 50ml</h3>
+          <div class="chips"><span class="chip rocket">🚀 로켓배송</span></div>
+          <p class="price-row"><span class="pct">55%</span><span class="now">12,150원</span></p>
+          <p class="meta"><span>가격·할인율 12/26 기준</span><span class="go">쿠팡에서 보기 →</span></p>
+        </div>
+      </a>
+    </article>
+    <article class="card card-coupang" data-cat="coupang">
+      <a class="card-link" href="https://link.coupang.com/a/jNfz9ntf8m" target="_blank" rel="noopener nofollow sponsored" aria-label="라운드랩 독도 토너 500ml — 쿠팡에서 보기">
+        <div class="body">
+          <p class="brand">라운드랩</p>
+          <h3>독도 토너 500ml</h3>
+          <div class="chips"><span class="chip rocket">🚀 로켓배송</span></div>
+          <p class="price-row"><span class="pct">56%</span><span class="now">12,980원</span></p>
+          <p class="meta"><span>가격·할인율 12/26 기준</span><span class="go">쿠팡에서 보기 →</span></p>
+        </div>
+      </a>
+    </article>
+    <article class="card card-coupang" data-cat="coupang">
+      <a class="card-link" href="https://link.coupang.com/a/jNfBpdfGvc" target="_blank" rel="noopener nofollow sponsored" aria-label="메디필 멜라논 엑스 크림 30ml — 쿠팡에서 보기">
+        <div class="body">
+          <p class="brand">메디필</p>
+          <h3>멜라논 엑스 크림 30ml</h3>
+          <div class="chips"><span class="chip rocket">🚀 로켓배송</span></div>
+          <p class="price-row"><span class="pct">72%</span><span class="now">8,900원</span></p>
+          <p class="meta"><span>가격·할인율 12/26 기준</span><span class="go">쿠팡에서 보기 →</span></p>
+        </div>
+      </a>
+    </article>
+  </section>
 
   <aside class="notice" aria-label="대가성 안내">
     <strong>꼭 확인해 주세요</strong>
@@ -382,7 +444,7 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
             <p class="brand">NAVER SMARTSTORE</p>
             <h3>오늘의 생활 마켓</h3>
             <p class="desc">주방·수납·반려동물·겨울용품까지, 매일 쓸모 있는 생활용품을 합리적인 가격에.</p>
-            <p class="meta"><span>판매중 30건</span><span class="go">스마트스토어 →</span></p>
+            <p class="meta"><span>판매중 35건</span><span class="go">스마트스토어 →</span></p>
             <span class="cta">오늘의 생활 마켓 방문하기 →</span>
           </div>
         </a>
