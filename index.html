@@ -68,8 +68,9 @@ a{color:inherit}
 .card:hover{box-shadow:0 5px 18px rgba(140,100,40,.13)}
 .card-link{display:flex;text-decoration:none;color:inherit}
 .card-link:active{transform:scale(.995)}
-.thumb{position:relative;flex:0 0 112px;width:112px;aspect-ratio:1/1;background:#f6efe2;overflow:hidden}
-.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+/* 썸네일 — 108×108 정사각 화이트 타일 · object-fit:contain (잘림 0) */
+.thumb{position:relative;flex:0 0 108px;width:108px;height:108px;align-self:flex-start;margin:12px 0 12px 12px;background:#fff;border:1px solid #efe3cf;border-radius:12px;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:contain;display:block}
 .badge-best{position:absolute;top:8px;left:8px;background:linear-gradient(135deg,#a9772f,#d2aa63);color:#fff;font-size:10px;font-weight:800;letter-spacing:.1em;padding:4px 7px;border-radius:6px;box-shadow:0 2px 6px rgba(110,75,20,.32)}
 .badge-toss{position:absolute;top:8px;left:8px;background:#1f1a14;color:#ffe9b8;font-size:10px;font-weight:800;letter-spacing:.04em;padding:4px 8px;border-radius:6px}
 .rank{position:absolute;left:7px;bottom:7px;font-family:Georgia,"Times New Roman",serif;font-size:11px;font-weight:700;color:var(--gold-dark);background:rgba(255,252,244,.92);border:1px solid #e7d5b0;padding:2px 6px;border-radius:999px;line-height:1.2}
@@ -83,8 +84,9 @@ a{color:inherit}
 .pct{color:var(--sale);font-weight:800;font-size:15px;letter-spacing:-.01em}
 .now{font-size:16.5px;font-weight:800;letter-spacing:-.02em}
 .was{font-size:11.5px;color:#aa9b87;text-decoration:line-through}
-.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0 0;font-size:11.5px;color:var(--muted)}
-.go{color:var(--gold-dark);font-weight:700}
+.meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 8px;margin:6px 0 0;font-size:11.5px;color:var(--muted)}
+.meta span{white-space:nowrap}
+.go{color:var(--gold-dark);font-weight:700;margin-left:auto}
 .cta{display:inline-block;margin-top:9px;background:var(--ink);color:#fff6e4;font-size:12px;font-weight:700;letter-spacing:.01em;padding:8px 13px;border-radius:999px}
 .subprice{margin:5px 0 0;font-size:11.5px;color:var(--gold-dark);font-weight:600}
 .subprice.deal-price{margin-top:4px;font-size:13.5px;font-weight:800;color:var(--sale);letter-spacing:-.01em;line-height:1.4}
@@ -93,11 +95,10 @@ a{color:inherit}
 
 /* 토스 카드 */
 .card-toss{background:linear-gradient(135deg,#fffdf8 0%,#fff6e4 100%);border-color:#eddbb6}
-.card-toss .thumb{flex-basis:128px;width:128px}
 
 /* 스마트스토어 카드 */
 .card-store{background:linear-gradient(135deg,#fffdf8 0%,#fdf3e1 100%);border-color:#eddbb6}
-.store-mark{flex:0 0 112px;width:112px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:#f6ecd9}
+.store-mark{flex:0 0 108px;width:108px;height:108px;align-self:flex-start;margin:12px 0 12px 12px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#f6ecd9;overflow:hidden}
 .store-mark svg{width:52px;height:52px}
 .desc{margin:6px 0 0;font-size:12px;color:#6f6150;line-height:1.55}
 
@@ -141,8 +142,8 @@ a{color:inherit}
 .top-ramen:active{transform:scale(.995)}
 .top-ramen:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .top-ramen-inner{display:flex;gap:12px;padding:12px 14px 10px 12px;align-items:flex-start}
-.top-ramen .thumb{position:relative;flex:0 0 104px;width:104px;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:#fff;border:1px solid #eedcb8}
-.top-ramen .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.top-ramen .thumb{position:relative;flex:0 0 108px;width:108px;height:108px;border-radius:12px;overflow:hidden;background:#fff;border:1px solid #eedcb8}
+.top-ramen .thumb img{width:100%;height:100%;object-fit:contain;display:block}
 .top-ramen-badge{position:absolute;top:6px;left:6px;background:#c1492d;color:#fff;font-size:9.5px;font-weight:800;letter-spacing:.02em;padding:3px 7px;border-radius:999px;box-shadow:0 2px 6px rgba(120,30,10,.35)}
 .top-ramen .body{flex:1;min-width:0;padding:0}
 .top-ramen-title{margin:0 0 4px;font-size:16.5px;font-weight:800;line-height:1.32;letter-spacing:-.02em}
@@ -170,8 +171,8 @@ a{color:inherit}
 .card-living-coupang .body{padding:13px 14px 12px}
 .card-living-coupang .body h3{margin-bottom:5px}
 .card-living-coupang .brand{color:#a8421f}
-.badge-domestic{position:absolute;top:7px;left:7px;background:#c1492d;color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.02em;line-height:1.2;padding:4px 7px;border-radius:7px;box-shadow:0 2px 6px rgba(120,30,10,.32)}
-.badge-xmas{position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:999px;background:rgba(255,253,249,.94);border:1px solid #efd9b8;display:flex;align-items:center;justify-content:center;font-size:12px;line-height:1;box-shadow:0 1px 4px rgba(120,80,30,.18)}
+.badge-domestic{position:absolute;top:4px;left:4px;background:#c1492d;color:#fff;font-size:8px;font-weight:800;letter-spacing:0;line-height:1.15;padding:2px 4px;border-radius:5px;box-shadow:0 1px 4px rgba(120,30,10,.28)}
+.badge-xmas{position:absolute;top:4px;right:4px;width:16px;height:16px;border-radius:999px;background:rgba(255,253,249,.94);border:1px solid #efd9b8;display:flex;align-items:center;justify-content:center;font-size:9px;line-height:1;box-shadow:0 1px 3px rgba(120,80,30,.16)}
 .domestic-line{margin:0 0 5px;font-size:12.5px;font-weight:700;color:#7a5a22;line-height:1.4}
 .domestic-line strong{color:#c1492d;font-weight:800}
 .spec-detail{margin:0 0 2px;font-size:11.5px;color:#6f6150;line-height:1.5}
@@ -184,10 +185,6 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
 .disc p{margin:0}
 .disc p+p{margin-top:3px}
 .copy{margin:14px 0 0;font-size:10.5px;color:#b0a28e;letter-spacing:.04em}
-@media (min-width:560px){
-  .thumb{flex-basis:128px;width:128px}
-  .card-toss .thumb{flex-basis:148px;width:148px}
-}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .card,.tab,.top-store{transition:none}
@@ -245,6 +242,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
 
     <article class="card card-coupang" data-cat="coupang">
       <a class="card-link" href="https://link.coupang.com/a/jNfw4AFT4u" target="_blank" rel="noopener nofollow sponsored" aria-label="일리윤 히알루론 모이스춰 수분크림 100ml — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="img/coupang-illiyoon.webp" alt="일리윤 히알루론 모이스춰 수분크림 100ml" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">일리윤</p>
           <h3>히알루론 모이스춰 수분크림 100ml</h3>
@@ -256,6 +256,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-coupang" data-cat="coupang">
       <a class="card-link" href="https://link.coupang.com/a/jNfyJ8v4uq" target="_blank" rel="noopener nofollow sponsored" aria-label="닥터지 블랙 스네일크림 50ml — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="img/coupang-drg.webp" alt="닥터지 블랙 스네일크림 50ml" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">닥터지</p>
           <h3>블랙 스네일크림 50ml</h3>
@@ -267,6 +270,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-coupang" data-cat="coupang">
       <a class="card-link" href="https://link.coupang.com/a/jNfz9ntf8m" target="_blank" rel="noopener nofollow sponsored" aria-label="라운드랩 독도 토너 500ml — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="img/coupang-roundlab.webp" alt="라운드랩 독도 토너 500ml" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">라운드랩</p>
           <h3>독도 토너 500ml</h3>
@@ -278,6 +284,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-coupang" data-cat="coupang">
       <a class="card-link" href="https://link.coupang.com/a/jNfBpdfGvc" target="_blank" rel="noopener nofollow sponsored" aria-label="메디필 멜라논 엑스 크림 30ml — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="img/coupang-medipeel.webp" alt="메디필 멜라논 엑스 크림 30ml" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">메디필</p>
           <h3>멜라논 엑스 크림 30ml</h3>
@@ -296,6 +305,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
 
     <article class="card card-coupang" data-cat="emergency">
       <a class="card-link" href="https://link.coupang.com/a/jNl5vwFHqu" target="_blank" rel="noopener nofollow sponsored" aria-label="생수 24병 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="img/emergency-water.webp" alt="생수 24병" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">생수</p>
           <h3>생수 24병</h3>
@@ -307,6 +319,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-coupang" data-cat="emergency">
       <a class="card-link" href="https://link.coupang.com/a/jNl6zvpXVI" target="_blank" rel="noopener nofollow sponsored" aria-label="햇반 24개입 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="img/emergency-rice.webp" alt="햇반 24개입" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">즉석밥</p>
           <h3>햇반 24개입</h3>
@@ -318,6 +333,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-coupang" data-cat="emergency">
       <a class="card-link" href="https://link.coupang.com/a/jNl7zky8qW" target="_blank" rel="noopener nofollow sponsored" aria-label="동원참치 8개입 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="img/emergency-tuna.webp" alt="동원참치 8개입" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">동원참치</p>
           <h3>동원참치 8개입</h3>
@@ -329,6 +347,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-coupang" data-cat="emergency">
       <a class="card-link" href="https://link.coupang.com/a/jNl8t5xSnY" target="_blank" rel="noopener nofollow sponsored" aria-label="핫앤쿡 발열 전투식량 — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="img/emergency-hot.webp" alt="핫앤쿡 발열 전투식량" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">핫앤쿡</p>
           <h3>발열 전투식량</h3>
@@ -340,6 +361,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-coupang" data-cat="emergency">
       <a class="card-link" href="https://link.coupang.com/a/jNl9nD2FnE" target="_blank" rel="noopener nofollow sponsored" aria-label="휴대용 가스버너 (케이스 포함) — 쿠팡에서 보기">
+        <div class="thumb">
+          <img src="img/emergency-burner.webp" alt="휴대용 가스버너 (케이스 포함)" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">캠핑</p>
           <h3>휴대용 가스버너 (케이스 포함)</h3>
@@ -358,6 +382,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
 
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/FNtRLE9C" target="_blank" rel="noopener nofollow sponsored" aria-label="세포랩 바이오제닉 에센스 오리지널 90% 155ml 2개입 기획세트 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-cepolab.webp" alt="세포랩 바이오제닉 에센스 오리지널 90% 155ml 2개입 기획세트" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">세포랩</p>
           <h3>세포랩 바이오제닉 에센스 오리지널 90% 155ml 2개입 기획세트</h3>
@@ -369,6 +396,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/52af8ELD" target="_blank" rel="noopener nofollow sponsored" aria-label="[네이버픽PICK 어워즈 크림1위] 아이오페 6세대 슈퍼바이탈 크림 50ml (안티에이징 탄력 주름개선 크림) — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-iope.webp" alt="아이오페 6세대 슈퍼바이탈 크림 50ml" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">아이오페</p>
           <h3>[네이버픽PICK 어워즈 크림1위] 아이오페 6세대 슈퍼바이탈 크림 50ml (안티에이징 탄력 주름개선 크림)</h3>
@@ -380,6 +410,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/xONTuT4G" target="_blank" rel="noopener nofollow sponsored" aria-label="[1+1] 달바 비건 워터풀 핑크 톤업 선크림 50mlX2개 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-dalba.webp" alt="[1+1] 달바 비건 워터풀 핑크 톤업 선크림 50mlX2개" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">달바</p>
           <h3>[1+1] 달바 비건 워터풀 핑크 톤업 선크림 50mlX2개</h3>
@@ -391,6 +424,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/F3E4CRJH" target="_blank" rel="noopener nofollow sponsored" aria-label="이니스프리 화산송이 바하 모공 블랙헤드 폼클렌징 150g, 2개 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-innisfree.webp" alt="이니스프리 화산송이 바하 모공 블랙헤드 폼클렌징 150g, 2개" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">이니스프리</p>
           <h3>이니스프리 화산송이 바하 모공 블랙헤드 폼클렌징 150g, 2개</h3>
@@ -402,6 +438,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/5wrQPcJD" target="_blank" rel="noopener nofollow sponsored" aria-label="우르오스 올인원 스킨밀크(중건성) 200ml, 1개 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-ulos-milk.webp" alt="우르오스 올인원 스킨밀크(중건성) 200ml, 1개" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">우르오스</p>
           <h3>우르오스 올인원 스킨밀크(중건성) 200ml, 1개</h3>
@@ -413,6 +452,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/xJcEJsVZ" target="_blank" rel="noopener nofollow sponsored" aria-label="우르오스 스킨워시 (남자 바디워시) 500ml, 2개 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-ulos-wash.webp" alt="우르오스 스킨워시 (남자 바디워시) 500ml, 2개" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">우르오스</p>
           <h3>우르오스 스킨워시 (남자 바디워시) 500ml, 2개</h3>
@@ -424,6 +466,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/xEX4roeQ" target="_blank" rel="noopener nofollow sponsored" aria-label="맥 러스터글래스 쉬어 샤인 립스틱 3.5g — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-mac.webp" alt="맥 러스터글래스 쉬어 샤인 립스틱 3.5g" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">맥</p>
           <h3>맥 러스터글래스 쉬어 샤인 립스틱 3.5g</h3>
@@ -435,6 +480,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/FjmAY1Id" target="_blank" rel="noopener nofollow sponsored" aria-label="[슈퍼적립] 에이지투웨니스 글래스 스킨 에센스 팩트 글로우/퍼펙트 12.5g 본품+리필(+립미니+퍼프2매) (SPF50+) 광채 촉촉 파운데이션 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-age20s.webp" alt="에이지투웨니스 글래스 스킨 에센스 팩트 12.5g 본품+리필" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">에이지투웨니스</p>
           <h3>[슈퍼적립] 에이지투웨니스 글래스 스킨 에센스 팩트 글로우/퍼펙트 12.5g 본품+리필(+립미니+퍼프2매) (SPF50+) 광채 촉촉 파운데이션</h3>
@@ -446,6 +494,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/FSvZLnhs" target="_blank" rel="noopener nofollow sponsored" aria-label="[스킨푸드] (5매)블루 캐모마일 히알루로닉 겔 마스크팩 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-skinfood-blue.webp" alt="[스킨푸드] (5매)블루 캐모마일 히알루로닉 겔 마스크팩" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">스킨푸드</p>
           <h3>[스킨푸드] (5매)블루 캐모마일 히알루로닉 겔 마스크팩</h3>
@@ -457,6 +508,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/xTyCX588" target="_blank" rel="noopener nofollow sponsored" aria-label="[스킨푸드] (2개)에그 화이트 포어 워시오프 마스크팩 120g — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-skinfood-egg.webp" alt="[스킨푸드] (2개)에그 화이트 포어 워시오프 마스크팩 120g" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">스킨푸드</p>
           <h3>[스킨푸드] (2개)에그 화이트 포어 워시오프 마스크팩 120g</h3>
@@ -468,6 +522,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/5c8ePBYj" target="_blank" rel="noopener nofollow sponsored" aria-label="[스킨푸드] (2개)딸기슈가 매끈모공 푸드마스크팩 120g — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-skinfood-strawberry.webp" alt="[스킨푸드] (2개)딸기슈가 매끈모공 푸드마스크팩 120g" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">스킨푸드</p>
           <h3>[스킨푸드] (2개)딸기슈가 매끈모공 푸드마스크팩 120g</h3>
@@ -479,6 +536,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/5Gc23Iiu" target="_blank" rel="noopener nofollow sponsored" aria-label="밀본 염색약 새치커버 뿌리염색 셀프염모제 저자극 순한 밝은 흰머리커버 올디브보떼 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-milbon.webp" alt="밀본 염색약 새치커버 뿌리염색 올디브보떼" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">밀본</p>
           <h3>밀본 염색약 새치커버 뿌리염색 셀프염모제 저자극 순한 밝은 흰머리커버 올디브보떼</h3>
@@ -490,6 +550,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-beauty">
       <a class="card-link" href="https://naver.me/GRDV0lPx" target="_blank" rel="noopener nofollow sponsored" aria-label="라입 R3 아르간 오일 헤어 에센스 100ml 1+1 베이비파우더 &amp; 엘레강스 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-raip.webp" alt="라입 R3 아르간 오일 헤어 에센스 100ml 1+1 베이비파우더 &amp; 엘레강스" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">라입</p>
           <h3>라입 R3 아르간 오일 헤어 에센스 100ml 1+1 베이비파우더 &amp; 엘레강스</h3>
@@ -528,6 +591,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
 
     <article class="card card-naver" data-cat="naver-living">
       <a class="card-link" href="https://naver.me/FoXKbBGj" target="_blank" rel="noopener nofollow sponsored" aria-label="1+1 헤트라스 퍼퓸 버블 대용량 핸드워시 515ml 2개입 선물세트 손세정제 핸드솝 거품비누 플라워파크 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-hetras.webp" alt="1+1 헤트라스 퍼퓸 버블 대용량 핸드워시 515ml 2개입 플라워파크" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">헤트라스</p>
           <h3>1+1 헤트라스 퍼퓸 버블 대용량 핸드워시 515ml 2개입 선물세트 손세정제 핸드솝 거품비누 플라워파크</h3>
@@ -539,6 +605,9 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     </article>
     <article class="card card-naver" data-cat="naver-living">
       <a class="card-link" href="https://naver.me/xdMRbxks" target="_blank" rel="noopener nofollow sponsored" aria-label="아이깨끗해 X 헬로키티 대용량 핸드워시 리필 순향 4.5L+공용기 — 네이버에서 보기">
+        <div class="thumb">
+          <img src="img/naver-lionmall.webp" alt="아이깨끗해 X 헬로키티 대용량 핸드워시 리필 순향 4.5L+공용기" width="300" height="300" loading="lazy" decoding="async">
+        </div>
         <div class="body">
           <p class="brand">아이깨끗해</p>
           <h3>아이깨끗해 X 헬로키티 대용량 핸드워시 리필 순향 4.5L+공용기</h3>
