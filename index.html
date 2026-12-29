@@ -187,6 +187,18 @@ a{color:inherit}
 .card-living-toss .meta{margin-top:7px}
 .toss-disc{margin:0 0 12px;padding:9px 11px;border-radius:11px;background:#fff4e2;border:1px solid #ecd7b0;font-size:11px;line-height:1.55;color:#7a5620;word-break:keep-all}
 
+/* 상단 검색창 */
+.search{position:relative;display:flex;align-items:center;gap:8px;height:46px;margin:0 0 14px;padding:0 14px;background:var(--paper);border:1px solid var(--line);border-radius:999px;box-shadow:0 2px 10px rgba(140,100,40,.06);transition:border-color .15s,box-shadow .15s}
+.search:focus-within{border-color:#cdb17c;box-shadow:0 0 0 3px rgba(179,135,62,.14)}
+.search-ico{flex:0 0 18px;width:18px;height:18px;color:var(--gold-dark);display:block}
+.search-input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:14px;font-weight:600;color:var(--ink);padding:0;margin:0;-webkit-appearance:none;appearance:none}
+.search-input::placeholder{color:#b0a28e;font-weight:500}
+.search-input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.search-clear{flex:0 0 24px;width:24px;height:24px;border:0;border-radius:999px;background:var(--gold-soft);color:var(--gold-dark);font-size:15px;line-height:1;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.search-clear[hidden]{display:none}
+.search-clear:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.search-status{margin:-6px 4px 12px;padding:0;font-size:11.5px;color:var(--muted);line-height:1.5}
+
 /* 푸터 */
 footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-align:center}
 .f-brand{margin:0 0 10px;font-size:14px;font-weight:800;color:var(--gold-dark);letter-spacing:.02em}
@@ -209,6 +221,13 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     <div class="ornament" aria-hidden="true"><i></i></div>
     <p class="tagline">매일의 삶이 조금 더 편해지는<br>생활 꿀템만 골라 담았어요.</p>
   </header>
+
+  <div class="search" role="search">
+    <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+    <input id="searchInput" class="search-input" type="search" inputmode="search" enterkeyhint="search" placeholder="제품명으로 검색 (예: 치약, 라면, 프라이팬)" aria-label="제품명으로 검색" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button type="button" class="search-clear" id="searchClear" aria-label="검색어 지우기" hidden>×</button>
+  </div>
+  <p class="search-status" id="searchStatus" role="status" aria-live="polite" hidden></p>
 
   <a class="top-ramen" href="https://toss.shopping/_m/Jc5hfNob" target="_blank" rel="noopener nofollow sponsored" data-cat="toss" aria-label="🍜 쇼츠 1위! 전자레인지 라면 용기 2개 (토스쇼핑) — 맥스 앤 맥스 전자레인지 라면 용기 2개 (1L) 토스쇼핑에서 보기">
     <div class="top-ramen-inner">
@@ -580,17 +599,17 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     <p class="naver-disc">이 섹션의 네이버 링크는 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 일정액의 수수료를 제공받습니다. (가격·할인율은 2026-12-26 기준, 결제 전 실시간 가격 확인)</p>
     <p class="coupang-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (가격·할인율은 2026-12-27 기준, 덴티스테 치약은 2026-12-29 기준, 결제 전 실시간 가격 확인)</p>
 
-    <article class="card card-coupang card-living-coupang" data-cat="naver-living">
-      <a class="card-link" href="https://link.coupang.com/a/jSATE2FUfQ" target="_blank" rel="noopener nofollow sponsored" aria-label="덴티스테 플러스 화이트 치약 200g (1개) — 쿠팡에서 보기">
+    <article class="card card-coupang card-living-coupang" data-cat="naver-living" data-search="치약 덴티스테 구취 커피 누런이 누렁이 누렁리 누런이 치약 누렁이 치약 누렁리 치약 입안 개운함 로켓배송 200g">
+      <a class="card-link" href="https://link.coupang.com/a/jSATE2FUfQ" target="_blank" rel="noopener nofollow sponsored" aria-label="덴티스테 플러스 화이트 치약 200g — 쿠팡에서 보기">
         <div class="thumb">
-          <img src="img/dentiste-plus-white-200g.webp" alt="덴티스테 플러스 화이트 치약 200g (1개)" width="300" height="300" loading="lazy" decoding="async">
+          <img src="img/dentiste-plus-white-200g.webp" alt="덴티스테 플러스 화이트 치약 200g" width="300" height="300" loading="lazy" decoding="async">
           <span class="badge-domestic">로켓배송</span>
         </div>
         <div class="body">
           <p class="brand">덴티스테</p>
-          <h3>덴티스테 플러스 화이트 치약 200g (1개)</h3>
+          <h3>덴티스테 플러스 화이트 치약 200g</h3>
           <p class="domestic-line"><strong>로켓배송</strong> · 200g · 1개</p>
-          <p class="spec-detail">입안 개운함 · 구취 케어 · 10g당 645원</p>
+          <p class="spec-detail">커피 후 입안 개운함 · 구취 케어 · 10g당 645원</p>
           <p class="price-row"><span class="now">12,900원</span></p>
           <p class="meta"><span>가격 12/29 기준</span><span class="go">쿠팡에서 보기 →</span></p>
         </div>
@@ -1065,22 +1084,102 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
   var cards = document.querySelectorAll('[data-cat]');
   var sections = document.querySelectorAll('[data-section]');
   var nav = document.querySelector('.tabs');
-  function apply(filter){
+  var input = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('searchClear');
+  var statusEl = document.getElementById('searchStatus');
+  var activeTab = 'all';
+  var prevTab = 'all';
+
+  function norm(s){ return String(s || '').toLowerCase().replace(/\s+/g, ''); }
+  var cache = [];
+  for (var c=0;c<cards.length;c++){
+    var raw = (((cards[c].getAttribute('data-search') || '') + ' ' + (cards[c].textContent || ''))).toLowerCase().replace(/\s+/g, ' ');
+    cache.push({ el: cards[c], flat: raw.replace(/\s+/g, '') });
+  }
+
+  function matches(item, q){
+    var qn = norm(q);
+    if (!qn) return true;
+    if (item.flat.indexOf(qn) !== -1) return true;
+    var parts = q.toLowerCase().trim().split(/\s+/);
+    for (var i=0;i<parts.length;i++){
+      if (item.flat.indexOf(norm(parts[i])) === -1) return false;
+    }
+    return true;
+  }
+
+  function setTabs(filter){
     for (var i=0;i<tabs.length;i++){
       var on = tabs[i].dataset.filter === filter;
       tabs[i].classList.toggle('active', on);
       tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
     }
-    for (var j=0;j<cards.length;j++){
-      cards[j].hidden = !(filter === 'all' || cards[j].dataset.cat === filter);
+  }
+
+  function render(){
+    var rawQ = input ? input.value : '';
+    var q = rawQ.trim();
+    var filter = q ? 'all' : activeTab;
+    setTabs(q ? '' : activeTab);
+    var count = 0;
+    for (var j=0;j<cache.length;j++){
+      var it = cache[j];
+      var tabOk = (filter === 'all' || it.el.dataset.cat === filter);
+      var ok = tabOk && matches(it, q);
+      it.el.hidden = !ok;
+      if (ok && q) count++;
     }
     for (var k=0;k<sections.length;k++){
-      sections[k].hidden = !(filter === 'all' || sections[k].dataset.section === filter);
+      var sec = sections[k];
+      var tabOkS = (filter === 'all' || sec.dataset.section === filter);
+      if (q) {
+        sec.hidden = !(tabOkS && !!sec.querySelector('[data-cat]:not([hidden])'));
+      } else {
+        sec.hidden = !tabOkS;
+      }
+    }
+    if (statusEl) {
+      if (q) {
+        statusEl.hidden = false;
+        statusEl.textContent = count ? ('‘' + q + '’ 검색 결과 ' + count + '개') : ('‘' + q + '’ 검색 결과가 없어요. 다른 단어로 찾아보세요.');
+      } else {
+        statusEl.hidden = true;
+        statusEl.textContent = '';
+      }
+    }
+    if (clearBtn) clearBtn.hidden = !rawQ;
+  }
+
+  if (input) {
+    input.addEventListener('input', function(){
+      if (input.value.trim() && activeTab !== 'all') prevTab = activeTab;
+      if (!input.value.trim()) activeTab = prevTab;
+      render();
+    });
+    input.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && input.value) {
+        e.preventDefault();
+        input.value = '';
+        activeTab = prevTab;
+        render();
+      }
+    });
+    if (clearBtn) {
+      clearBtn.addEventListener('click', function(){
+        input.value = '';
+        activeTab = prevTab;
+        render();
+        input.focus();
+      });
     }
   }
+
   for (var i=0;i<tabs.length;i++){
     tabs[i].addEventListener('click', function(){
-      apply(this.dataset.filter);
+      if (input && input.value) input.value = '';
+      activeTab = this.dataset.filter;
+      prevTab = activeTab;
+      render();
       var y = nav.getBoundingClientRect().top + window.pageYOffset;
       if (window.pageYOffset > y) window.scrollTo(0, y);
       if (history.replaceState) {
@@ -1090,7 +1189,8 @@ footer{margin-top:30px;padding:20px 4px 0;border-top:1px solid var(--line);text-
     });
   }
   var h = location.hash.replace('#','');
-  if (h && document.querySelector('.tab[data-filter="'+h+'"]')) apply(h);
+  if (h && document.querySelector('.tab[data-filter="'+h+'"]')) { activeTab = h; prevTab = h; }
+  render();
 })();
 </script>
 </body>
